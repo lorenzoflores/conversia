@@ -22,7 +22,9 @@ Un monorepo en TypeScript (`pnpm` + `Turborepo`) con un núcleo común reutiliza
 - `packages/` — Núcleo (`core`), escritura en el DOM (`filler`), bóveda cifrada (`vault`), validadores (`validators`), cliente LLM (`llm-client`) y componentes de chat (`ui-chat`).
 - `apps/extension` — Extensión para Chrome/Firefox con WXT (Manifest V3) y React.
 - `apps/mobile` — App móvil con Expo (Fase 2).
-- `apps/api` — Proxy ligero con Hono desplegado en Railway.
+- `apps/api` — Proxy ligero con Hono desplegado en Railway, con opción de usar tu propia clave (BYOK) y límites de uso.
+
+Detalle completo en [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md).
 
 ## 🗺️ Hoja de ruta
 
